@@ -1,0 +1,2 @@
+drwxrwxr-x 2 melike kulup 4096 Dec  9 14:37 /srv/kulup
+kulup:x:1001:melike
