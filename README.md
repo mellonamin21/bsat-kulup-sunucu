@@ -7,8 +7,7 @@ GitHub: mellonamin21
 Bu depo, Bilişim Sistemleri Altyapı ve Teknolojileri dersi dönem ödevi için kurduğum kulüp web sunucusunun kayıtlarını içerir. Sunucu kendi Ubuntu ortamımda çalışıyor.
 
 ## Adım 1: Makine bilgisi
-free -h, df -h /, nproc ve ip -br a komutlarıyla makineyi tanıdım. Makinede 32 GB bellek var, kök dizin (/) diskinin %... kadarı dolu, ... işlemci çekirdeği var ve IP adresim ... Çıktıları kanitlar/1-makine.txt dosyasına kaydettim.
-
+free -h, df -h /, nproc ve ip -br a komutlarıyla makineyi tanıdım. Makinede 15 GB bellek var, kök dizin (/) diskinin %1'i dolu, 16 işlemci çekirdeği var ve IP adresim 172.27.220.222. Çıktıları kanitlar/1-makine.txt dosyasına kaydettim.
 ## Adım 2: Kulüp klasörü
 kulup grubunu oluşturdum ve kendi kullanıcımı bu gruba ekledim. /srv/kulup klasörünü açıp sahibini ben, grubunu kulup yaptım. İzinleri 775 (drwxrwxr-x) yaptım: ben ve grup okuyup yazabiliyor, diğerleri yalnızca okuyup girebiliyor.
 
